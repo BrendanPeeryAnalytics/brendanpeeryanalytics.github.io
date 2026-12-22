@@ -1,0 +1,41 @@
+---
+format:
+  html:
+    template: template.html
+    minimal: true
+    theme: none
+    html-math-method: plain
+---
+
+```{=html}
+<a class="skip" href="#work">Skip to projects</a>
+<header><nav class="wrap"><a class="brand" href="#home" aria-label="Brendan Peery home"><span class="mark">BP</span> <span>Brendan Peery</span></a>
+<div><a href="#work">Projects</a><a href="#about">About</a><a href="#contact">Contact</a><a class="git" href="https://github.com/BrendanPeeryAnalytics">GitHub ↗</a></div></nav></header>
+<main id="home">
+<div class="wrap hero"><div>
+<p class="label"><i></i> Applied Statistics &amp; Analytics</p>
+<h1>Brendan<br>R. Peery<span>.</span></h1>
+<p class="intro">I study statistics at Brigham Young University. I use R and SQL to explore questions about sports, housing and healthcare operations.</p>
+<div class="actions"><a class="btn" href="#work">Explore projects <b>↓</b></a><a class="textlink" href="#about">About me</a></div>
+</div>
+<article class="feature">
+<div class="kicker"><span>Featured analysis</span><a href="#wnba" aria-label="Open WNBA study">↗</a></div>
+<h2>How often do WNBA teams shoot threes?</h2>
+<div class="stat"><strong id="rate">34.8%</strong><div>of field goal attempts<br>in <b id="year">2025</b></div></div>
+<div id="graph"></div>
+<label class="slider">Explore by season <input id="season" type="range" min="2002" max="2025" value="2025" aria-label="WNBA season"><output for="season" id="out">2025</output></label>
+</article></div>
+<section id="work" class="wrap">
+<div class="heading"><h2>Selected projects</h2><div class="filters" role="group" aria-label="Filter by topic"><button aria-pressed="true">All</button><button aria-pressed="false">Sports</button><button aria-pressed="false">Housing</button><button aria-pressed="false">Healthcare</button></div></div>
+<div id="list"></div>
+<noscript><a href="https://github.com/BrendanPeeryAnalytics">See all five projects on GitHub</a></noscript>
+</section>
+<section id="about"><div class="wrap bio"><div><p class="label"><i></i> About me</p><h2>From baseball to statistics.</h2></div><div>
+<p>As a baseball fan, I wanted to know whether teams with bigger payrolls hit for a higher average. That question led me to compare 250 team-seasons and see how much the answer changed when I accounted for the year.</p>
+<p>At BYU, I’m pursuing a B.S. in Statistics with an emphasis in Applied Statistics &amp; Analytics. I also work on the Life Sciences IT service desk, where I help faculty and students troubleshoot software and hardware.</p>
+<dl><dt>Education</dt><dd>Brigham Young University · Statistics, B.S. in progress<br>Salt Lake Community College · Associate of Science</dd><dt>Tools</dt><dd>R, SQL, MySQL, ggplot2, Tableau, Quarto</dd><dt>Interests</dt><dd>Sports analytics, survey sampling, financial markets</dd></dl>
+<button class="textlink" id="resume">View résumé ↗</button></div></div></section>
+</main>
+<footer id="contact"><div class="wrap"><p class="label">Contact</p><h2>Interested in my work?</h2><p>Find my code and project discussions on GitHub. For a question about an analysis, open an issue in its repository.</p><div class="actions"><a class="btn" href="https://github.com/BrendanPeeryAnalytics">GitHub profile ↗</a><a href="#home">Back to top ↑</a></div><small>Brendan R. Peery · Built with Quarto and GitHub Pages</small></div></footer>
+<dialog aria-labelledby="title"><button class="close" aria-label="Close">×</button><div id="detail"></div></dialog>
+```
